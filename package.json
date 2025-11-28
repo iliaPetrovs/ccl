@@ -1,0 +1,11 @@
+{
+  "name": "ccl-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "pnpm --filter @ilja.petrovs/ccl build",
+    "dev": "pnpm --filter @ilja.petrovs/ccl dev",
+    "storybook": "pnpm --filter @ilja.petrovs/ccl storybook"
+  },
+  "devDependencies": {}
+}
